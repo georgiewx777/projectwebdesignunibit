@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bg" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моето любимо място | Пловдив</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar container">
+            <div class="logo">
+                <a href="index.html">Пловдив<span>.</span></a>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Начало</a></li>
+                <li><a href="#landmarks">Забележителности</a></li>
+                <li><a href="#gallery">Галерия</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Превключи тъмен режим">🌙</button>
+                <button class="hamburger" id="hamburger" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content container">
+                <h1>Добре дошли в Пловдив</h1>
+                <p>Най-старият жив град в Европа. Открийте магията на тепетата, калдъръмените улички и вековната история.</p>
+                <a href="#landmarks" class="btn">Разгледай града</a>
+            </div>
+        </section>
+
+        <article class="about-city container">
+            <div class="about-text">
+                <h2>Защо това е моето любимо място?</h2>
+                <p>Пловдив съчетава в себе си хилядолетна история и модерен градски дух. Разходката из Стария град те пренася в епохата на Възраждането, а квартал "Капана" пулсира с енергията на съвременното изкуство и занаяти.</p>
+            </div>
+        </article>
+
+        <section id="landmarks" class="container">
+            <h2 class="section-title">Топ Забележителности</h2>
+            <div class="grid-landmarks">
+                <div class="card">
+                    <img src="antichen.jpg" alt="Античен театър">
+                    <div class="card-content">
+                        <h3>Античен театър</h3>
+                        <p>Един от най-добре запазените антични театри в света, разположен между Джамбаз и Таксим тепе.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="stariqgrad.jpg" alt="Стария град">
+                    <div class="card-content">
+                        <h3>Старият град</h3>
+                        <p>Архитектурен резерват, съхранил прекрасни къщи от епохата на Българското възраждане.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="kapana.jpeg" alt="Капана">
+                    <div class="card-content">
+                        <h3>Квартал "Капана"</h3>
+                        <p>Кварталът на творческите индустрии, изпълнен с галерии, работилници и уютни кафенета.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="container">
+            <h2 class="section-title">Галерия</h2>
+            <div class="flex-gallery">
+                <img src="plovdiv1.jpg" alt="Пловдив пейзаж 1">
+                <img src="plovdiv2.jpg" alt="Пловдив пейзаж 2">
+                <img src="plovdiv3.jpg" alt="Пловдив пейзаж 3">
+                <img src="plovdiv4.jpg" alt="Пловдив пейзаж 4">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Моето любимо място - Мирослав Георгиев . Всички права запазени.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bg" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | Пловдив</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar container">
+            <div class="logo">
+                <a href="index.html">Пловдив<span>.</span></a>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="index.html#landmarks">Забележителности</a></li>
+                <li><a href="index.html#gallery">Галерия</a></li>
+                <li><a href="contact.html" class="active">Контакти</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button id="theme-toggle">🌙</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container page-spacing">
+        <h1 class="section-title">Свържете се с нас</h1>
+        
+        <section class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Туристически информационен център</h3>
+                <p>Ако имате въпроси относно посещението си в Пловдив, не се колебайте да ни пишете!</p>
+                <ul>
+                    <li>📍 пл. „Централен“ 1, Пловдив</li>
+                    <li>📞 +359 99 888 777</li>
+                    <li>✉️ unibit@plovdiv.bg</li>
+                </ul>
+            </div>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Вашето име</label>
+                    <input type="text" id="name" placeholder="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Имейл адрес</label>
+                    <input type="email" id="email" placeholder="ivan@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Съобщение</label>
+                    <textarea id="message" rows="5" placeholder="Напишете вашето съобщение тук..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-submit">Изпрати запитване</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Моето любимо място - Мирослав Георгиев. Всички права запазени.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
